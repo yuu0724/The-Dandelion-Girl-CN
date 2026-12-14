@@ -51,6 +51,10 @@
 
 ## 卸载
 
+退出游戏，将压缩包里的「卸载中文补丁.cmd」放在游戏根目录（与 TheDandelionGirlDirectorsCut.exe 同级），双击运行，输入 Y 并回车。脚本会把补丁文件移到游戏根目录下的 Dandelion-CN-Backup-时间戳 文件夹，保留存档。恢复时将备份中的 game 文件夹复制回游戏根目录即可。
+
+### 手动卸载
+
 退出游戏后，将以下两个文件夹移到游戏目录外，再重新启动游戏即可恢复英文。
 
 - game/tl/dandelion_zh
@@ -63,4 +67,5 @@
 部分环境下快进指示符可能显示为方框。同步入口已检查，尚未实测远程上传和下载。
 
 如遇错字、译文问题或显示异常，欢迎通过 [GitHub Issues](https://github.com/yuu0724/The-Dandelion-Girl-CN/issues) 反馈。请尽量附上相关句子或截图，避免在标题中透露剧情。
+
 
